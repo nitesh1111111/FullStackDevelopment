@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyTrail | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <h1>StudyTrail</h1>
+      <p>Free learning resources for every student</p>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#materials">Study Materials</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <figure>
+        <img src="https://picsum.photos/id/0/900/600" alt="Laptop and coffee on a desk, ready for a study session">
+        <figcaption>Pick a course, follow the modules, and study when it suits you.</figcaption>
+      </figure>
+      <div class="hero-text">
+        <h2>Everything you need to study, in one place</h2>
+        <p>StudyTrail collects courses, notes, tutorials and audio guides for students. Start with a course below or browse the study materials.</p>
+        <a class="btn" href="#courses">Browse courses</a>
+      </div>
+    </section>
+
+    <div class="page-layout">
+      <div class="content">
+
+        <section id="courses">
+          <h2>Popular courses</h2>
+          <div class="card-grid">
+            <article class="card">
+              <img src="https://picsum.photos/id/1/600/400" alt="Person working on a laptop for the web development course">
+              <h3>Web Development</h3>
+              <p>HTML, CSS and the basics of building responsive pages.</p>
+              <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener">Open MDN Learn</a>
+            </article>
+            <article class="card">
+              <img src="https://picsum.photos/id/20/600/400" alt="Notebook and glasses on a desk for the databases course">
+              <h3>Databases</h3>
+              <p>Tables, queries and how to design a clean schema.</p>
+              <a href="https://www.w3schools.com/sql/" target="_blank" rel="noopener">Open SQL tutorial</a>
+            </article>
+            <article class="card">
+              <img src="https://picsum.photos/id/180/600/400" alt="Pen resting on a notebook for the algorithms course">
+              <h3>Algorithms</h3>
+              <p>Searching, sorting and thinking about efficiency.</p>
+              <a href="https://visualgo.net" target="_blank" rel="noopener">Open VisuAlgo</a>
+            </article>
+            <article class="card feature">
+              <img src="https://picsum.photos/id/24/1000/400" alt="Open book lying on the grass for the study skills course">
+              <h3>Study Skills</h3>
+              <p>Plan your week, take better notes and prepare for exams without last-minute stress.</p>
+              <a href="#materials">See the study materials</a>
+            </article>
+          </div>
+        </section>
+
+        <section id="materials">
+          <h2>Study materials</h2>
+          <article>
+            <h3>Module 1: Getting started with HTML</h3>
+            <p>Learn what each tag does and how to structure a page with semantic elements.</p>
+            <ul>
+              <li>Headings, paragraphs and lists</li>
+              <li>Links and images</li>
+              <li>Semantic layout elements</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Module 2: Styling with CSS</h3>
+            <p>Follow these steps to style your first page.</p>
+            <ol>
+              <li>Link a stylesheet to your page</li>
+              <li>Choose colors and fonts</li>
+              <li>Lay out content with Flexbox and Grid</li>
+              <li>Add media queries for small screens</li>
+            </ol>
+          </article>
+        </section>
+
+        <section id="media">
+          <h2>Watch and listen</h2>
+          <div class="media-row">
+            <figure>
+              <video controls preload="metadata" poster="https://picsum.photos/id/0/640/360">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video element.
+              </video>
+              <figcaption>Video: a sample lesson clip</figcaption>
+            </figure>
+            <figure>
+              <audio controls preload="metadata">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+              <figcaption>Audio: a sample study podcast clip</figcaption>
+            </figure>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="sidebar">
+        <section id="announcements" class="side-box">
+          <h2>Announcements</h2>
+          <ul>
+            <li>New SQL practice sheet added</li>
+            <li>Library open late during exam week</li>
+            <li>Weekly study group starts Monday</li>
+          </ul>
+        </section>
+        <section class="side-box">
+          <h2>Quick links</h2>
+          <ul>
+            <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+            <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools</a></li>
+            <li><a href="https://css-tricks.com/snippets/css/complete-guide-grid/" target="_blank" rel="noopener">CSS Grid guide</a></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section>
+        <h2>StudyTrail</h2>
+        <p>A student learning resource platform.</p>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#materials">Study Materials</a></li>
+          <li><a href="#media">Media</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>help@studytrail.example</p>
+      </section>
+    </div>
+    <p class="copy">&copy; 2026 StudyTrail. Built for 5CS045 Week 1 Workshop.</p>
+  </footer>
+
+</body>
+</html>
