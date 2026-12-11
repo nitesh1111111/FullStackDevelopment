@@ -1,0 +1,150 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5fa;
+}
+
+
+/* Header */
+
+header {
+    background-color: #2455a4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: #172f55;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+/* Main Content */
+
+main {
+    width: 85%;
+    margin: 20px auto;
+}
+
+
+/* Sections */
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+
+/* Courses */
+
+#courses {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+#courses h2 {
+    grid-column: 1 / -1;
+}
+
+
+/* Course Cards */
+
+.course-card {
+    background-color: #e5edff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.course-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.course-card h3 {
+    color: #2455a4;
+}
+
+
+/* Beginner Courses */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+
+/* Images */
+
+img {
+    width: 300px;
+    max-width: 100%;
+}
+
+
+/* Announcements */
+
+aside {
+    background-color: #dce8ff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #172f55;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #courses {
+        grid-template-columns: 1fr;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 92%;
+    }
+
+}
